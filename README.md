@@ -3,7 +3,7 @@
 ## Deskripsi
 Project ini dibuat untuk memenuhi tugas Praktikum 10 Pemrograman Web tentang PHP Object Oriented Programming (OOP) dan Framework Modular.
 Aplikasi ini menerapkan konsep pemrograman berorientasi objek, modularisasi program, penggunaan class, koneksi database, serta sistem routing menggunakan front controller.
-<img width="237" height="305" alt="Screenshot 2026-11-29 205303" src="https://github.com/user-attachments/assets/e6a873c9-0111-4f9b-88da-352b70a1c332" />
+
 <img width="768" height="443" alt="Screenshot 2026-12-06 132008" src="https://github.com/user-attachments/assets/4de5bf88-b39a-4456-a226-81b732aa950e" />
 ## Teknologi yang Digunakan
 - PHP
@@ -22,6 +22,10 @@ Aplikasi ini menerapkan konsep pemrograman berorientasi objek, modularisasi prog
 7. Menghapus barang.
 8. Routing halaman menggunakan index.php.
 9. Halaman 404 jika halaman tidak ditemukan.
+
+<img width="478" height="342" alt="Screenshot 2026-12-06 123259" src="https://github.com/user-attachments/assets/1fd2703d-6b34-4284-b568-ba6dad1ee41a" />
+<img width="267" height="290" alt="image" src="https://github.com/user-attachments/assets/e7c537e9-d377-4663-983f-6218eb5b32bc" />
+<img width="478" height="342" alt="Screenshot 2026-12-06 123259" src="https://github.com/user-attachments/assets/8b66de01-4847-40a9-8f87-4b10e3f0cb3d" />
 
 10. <img width="387" height="117" alt="Screenshot 2026-12-06 135145" src="https://github.com/user-attachments/assets/4b6410a1-090e-4308-8816-b05f6b8b55fc" />
 <img width="443" height="272" alt="Screenshot 2026-12-06 121204" src="https://github.com/user-attachments/assets/d27140a8-e40d-4cf8-8c31-3a5a4302df13" />
