@@ -82,7 +82,6 @@ Seluruh dokumentasi pengujian disimpan dalam folder ss.
 
 ## Kesimpulan
 Melalui praktikum ini, saya mempelajari penerapan konsep OOP dalam PHP, penggunaan class dan object, pengelolaan database, serta pembuatan aplikasi modular dengan sistem routing.
-
 <img width="290" height="347" alt="Screenshot 2026-12-06 105637" src="https://github.com/user-attachments/assets/cc467564-4901-44b0-9be7-d7d04ec56cfc" />
 <img width="443" height="272" alt="Screenshot 2026-12-06 121204" src="https://github.com/user-attachments/assets/7dbb2658-73da-48f0-a719-9bd199de4e65" />
 <img width="479" height="298" alt="Screenshot 2026-12-06 130053" src="https://github.com/user-attachments/assets/50749da8-5912-48f5-849b-c6ab826abb09" />
