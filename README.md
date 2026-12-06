@@ -1,5 +1,5 @@
 ##Praktikum 10-PHP dan Framework Modular
-<img width="290" height="347" alt="Screenshot 2026-12-06 105637" src="https://github.com/user-attachments/assets/18c50064-c969-447c-9762-79ec7284e43a" />
+
 ## Deskripsi
 Project ini dibuat untuk memenuhi tugas Praktikum 10 Pemrograman Web tentang PHP Object Oriented Programming (OOP) dan Framework Modular.
 Aplikasi ini menerapkan konsep pemrograman berorientasi objek, modularisasi program, penggunaan class, koneksi database, serta sistem routing menggunakan front controller.
@@ -40,7 +40,7 @@ Aplikasi ini menerapkan konsep pemrograman berorientasi objek, modularisasi prog
   src="https://github.com/user-attachments/assets/f0244feb-4562-46f3-b454-fe86ad9baf6e" />
 <img width="912" height="352" alt="WhatsApp Image 2026-12-06 at 19 17 18 (6)" src="https://github.com/user-attachments/assets/0866d6a2-460e-480f-8c0b-9c27edba585d" />
 <img width="641" height="438" alt="WhatsApp Image 2026-12-06 at 19 17 18" src="https://github.com/user-attachments/assets/d2ad5777-38b8-4210-ab01-0614cc7f37dc" />
-<img width="887" height="562" alt="WhatsApp Image 2026-12-06 at 19 17 19 (1)" src="https://github.com/user-attachments/assets/fd43486f-786d-4513-998d-d8735679eef7" />
+
 <img width="267" height="807" alt="WhatsApp Image 2026-12-06 at 19 17 19 (2)" src="https://github.com/user-attachments/assets/51a755ac-0f6c-4ab2-b630-ac3991e3cf61" />
 <img width="843" height="772" alt="WhatsApp Image 2026-12-06 at 19 17 19 (3)" src="https://github.com/user-attachments/assets/c5203fb5-95e0-4246-a250-dd56a200927c" />
 <img width="1117" height="465" alt="WhatsApp Image 2026-12-06 at 19 17 19 (4)" src="https://github.com/user-attachments/assets/2848986c-82f1-4b11-87fe-84edb2c09d00" />
@@ -50,11 +50,11 @@ Aplikasi ini menerapkan konsep pemrograman berorientasi objek, modularisasi prog
 <img width="955" height="632" alt="WhatsApp Image 2026-12-06 at 19 17 19 (8)" src="https://github.com/user-attachments/assets/dbbfc192-5fef-4e5f-99d8-d16018c3c6ad" />
 <img width="937" height="173" alt="WhatsApp Image 2026-12-06 at 19 17 19 (16)" src="https://github.com/user-attachments/assets/bc505cd7-8811-44b9-a136-76a817a52f9c" />
 <img width="948" height="270" alt="WhatsApp Image 2026-12-06 at 19 17 19 (17)" src="https://github.com/user-attachments/assets/f2cfbb2c-2ccb-44cd-9921-c5b41b75be20" />
-<img width="942" height="425" alt="WhatsApp Image 2026-12-06 at 19 17 19 (18)" src="https://github.com/user-attachments/assets/c3e21e8d-de73-457a-af67-d70ed9487b78" />
+
 <img width="1600" height="658" alt="WhatsApp Image 2026-12-06 at 19 17 19 (19)" src="https://github.com/user-attachments/assets/1d661aad-c197-4cec-b2c2-1077bb93e773" />
 <img width="958" height="496" alt="WhatsApp Image 2026-12-06 at 19 17 19 (20)" src="https://github.com/user-attachments/assets/8a232745-1d31-4ccf-b4f6-5f598c436100" />
-<img width="953" height="538" alt="WhatsApp Image 2026-12-06 at 19 17 19 (21)" src="https://github.com/user-attachments/assets/6a3b0bcb-14bc-4ab9-af26-ac67199bbc4e" />
-<img width="946" height="667" alt="WhatsApp Image 2026-12-06 at 19 17 19 (22)" src="https://github.com/user-attachments/assets/731a1d4b-5a93-4a28-bc6c-19f98a55d13b" />
+
+
 <img width="960" height="793" alt="WhatsApp Image 2026-12-06 at 19 17 19 (23)" src="https://github.com/user-attachments/assets/888431e3-23f7-4db9-a966-4af58d6480aa" />
 
 <img width="1600" height="469" alt="WhatsApp Image 2026-12-06 at 19 17 19 (25)" src="https://github.com/user-attachments/assets/0da4a92f-95c1-4742-8a19-641a300227a5" />
