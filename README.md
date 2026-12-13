@@ -67,7 +67,73 @@ Aplikasi ini menerapkan konsep pemrograman berorientasi objek, modularisasi prog
 <img width="937" height="568" alt="WhatsApp Image 2026-12-06 at 19 17 19" src="https://github.com/user-attachments/assets/477ee8ab-9534-4476-bd71-103fdd8ba017" />
 
 
+# LAB 11 – AUTENTIKASI DAN MANAJEMEN SESI PHP
 
+## A. Deskripsi Praktikum
 
+Pada praktikum Lab 11 ini, dilakukan pengembangan aplikasi Modular PHP dari praktikum Lab 10 dengan menambahkan fitur autentikasi dan manajemen sesi. Fitur ini digunakan untuk mengatur proses registrasi, login, logout, serta pembatasan hak akses pengguna.
 
+## B. Tujuan Praktikum
 
+1. Memahami konsep autentikasi dan manajemen sesi PHP.
+2. Membuat fitur registrasi pengguna.
+3. Membuat fitur login dan logout.
+4. Menggunakan session untuk menyimpan informasi pengguna.
+5. Menerapkan pembatasan hak akses berdasarkan role pengguna.
+
+## C. Fitur yang Ditambahkan
+
+1. **Registrasi:** Pengguna dapat membuat akun baru.
+2. <img width="959" height="474" alt="1 registrasi" src="https://github.com/user-attachments/assets/4b6676d0-cc09-4808-8aa5-322637c88093" />
+
+3. **Login:** Pengguna dapat masuk menggunakan email dan password.
+
+4. <img width="959" height="385" alt="2 login-admin" src="https://github.com/user-attachments/assets/16c9c865-e532-4336-87d0-d0c84ed90659" />
+
+5. **Logout:** Pengguna dapat keluar dari aplikasi.
+
+6. <img width="959" height="474" alt="5 logout" src="https://github.com/user-attachments/assets/2dca3204-5e0e-4918-855e-3e503a1a5003" />
+
+7. **Dashboard:** Halaman khusus pengguna yang sudah login.
+
+8. <img width="959" height="385" alt="4 dashboard" src="https://github.com/user-attachments/assets/f4c4428c-e160-425c-b619-81aba1596ce2" />
+
+9. **Manajemen Sesi:** Menyimpan informasi pengguna selama login.
+
+10. <img width="959" height="467" alt="Screenshot 2026-12-13 183838" src="https://github.com/user-attachments/assets/e76c8b26-5830-4071-8411-0b48cacde2eb" />
+
+11. **Hak Akses:** Membedakan pengguna dengan role User dan Admin.
+
+12. <img width="959" height="396" alt="7 admin-acces" src="https://github.com/user-attachments/assets/5eecff86-2f8b-4614-80c5-dcf8ae9f92c2" />
+
+13. **Proteksi Halaman:** Membatasi akses halaman tertentu agar hanya dapat dibuka oleh pengguna yang memiliki izin.
+
+<img width="635" height="393" alt="6 proteksi-login" src="https://github.com/user-attachments/assets/99d3b2f8-ddb8-41e8-b0e7-cc997c9cf6d6" />
+
+## D. Struktur Database
+
+Database yang digunakan adalah `latihan_oop`, dengan tabel `users` yang memiliki kolom:
+
+| No. | Nama Kolom | Keterangan |
+|---|---|---|
+| 1 | id | ID pengguna |
+| 2 | nama | Nama pengguna |
+| 3 | email | Email pengguna |
+| 4 | password_hash | Password yang sudah di-hash |
+| 5 | role | Hak akses pengguna |
+
+## E. File Tambahan Lab 11
+
+- `class/Auth.php`
+- `module/auth/register.php`
+- `module/auth/login.php`
+- `module/auth/logout.php`
+- `module/dashboard/index.php`
+
+## F. Pengujian Praktikum
+
+Pengujian dilakukan melalui browser dengan mencoba proses registrasi, login, logout, akses dashboard, serta pembatasan halaman berdasarkan hak akses User dan Admin.
+
+## G. Kesimpulan
+
+Melalui praktikum Lab 11, aplikasi Modular PHP dari Lab 10 berhasil dikembangkan dengan menambahkan fitur autentikasi, manajemen sesi, dan pembatasan hak akses. Dengan fitur tersebut, aplikasi dapat mengatur pengguna yang masuk serta membedakan hak akses antara User dan Admin.
