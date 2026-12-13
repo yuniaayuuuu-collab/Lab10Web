@@ -45,7 +45,6 @@ Aplikasi ini menerapkan konsep pemrograman berorientasi objek, modularisasi prog
 <img width="933" height="515" alt="WhatsApp Image 2026-12-06 at 19 17 18 (5)" 
   src="https://github.com/user-attachments/assets/f0244feb-4562-46f3-b454-fe86ad9baf6e" />
 <img width="912" height="352" alt="WhatsApp Image 2026-12-06 at 19 17 18 (6)" src="https://github.com/user-attachments/assets/0866d6a2-460e-480f-8c0b-9c27edba585d" />
-<img width="641" height="438" alt="WhatsApp Image 2026-12-06 at 19 17 18" src="https://github.com/user-attachments/assets/d2ad5777-38b8-4210-ab01-0614cc7f37dc" />
 
 <img width="267" height="807" alt="WhatsApp Image 2026-12-06 at 19 17 19 (2)" src="https://github.com/user-attachments/assets/51a755ac-0f6c-4ab2-b630-ac3991e3cf61" />
 <img width="843" height="772" alt="WhatsApp Image 2026-12-06 at 19 17 19 (3)" src="https://github.com/user-attachments/assets/c5203fb5-95e0-4246-a250-dd56a200927c" />
