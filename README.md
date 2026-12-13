@@ -1,4 +1,4 @@
-##Praktikum 10-PHP dan Framework Modular
+##Praktikum 10-PHP dan Framework Modular dan PRAKTIKUM 11 AUTENTIKASI DAN MANAJEMEN SESI PHP
 
 ## Deskripsi
 Project ini dibuat untuk memenuhi tugas Praktikum 10 Pemrograman Web tentang PHP Object Oriented Programming (OOP) dan Framework Modular.
