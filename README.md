@@ -1,4 +1,4 @@
-##Praktikum 10-PHP dan Framework Modular dan PRAKTIKUM 11 AUTENTIKASI DAN MANAJEMEN SESI PHP
+##Praktikum 10-PHP dan Framework Modular dan PRAKTIKUM 11 AUTENTIKASI DAN MANAJEMEN SESI PHP dan 12 PRAKTIKUM 12 INTEGRASI API DAN WEB DINAMIS
 
 ## Deskripsi
 Project ini dibuat untuk memenuhi tugas Praktikum 10 Pemrograman Web tentang PHP Object Oriented Programming (OOP) dan Framework Modular.
@@ -132,7 +132,50 @@ Database yang digunakan adalah `latihan_oop`, dengan tabel `users` yang memiliki
 ## F. Pengujian Praktikum
 
 Pengujian dilakukan melalui browser dengan mencoba proses registrasi, login, logout, akses dashboard, serta pembatasan halaman berdasarkan hak akses User dan Admin.
+!
 
 ## G. Kesimpulan
 
 Melalui praktikum Lab 11, aplikasi Modular PHP dari Lab 10 berhasil dikembangkan dengan menambahkan fitur autentikasi, manajemen sesi, dan pembatasan hak akses. Dengan fitur tersebut, aplikasi dapat mengatur pengguna yang masuk serta membedakan hak akses antara User dan Admin.
+
+# LAB 12 – INTEGRASI API DAN WEB DINAMIS
+
+## 1. Tujuan Praktikum
+Mempelajari integrasi API menggunakan PHP dan JavaScript Fetch API untuk mengambil serta mengirim data secara dinamis.
+
+## 2. Database
+- Database: `db_barang`
+- Tabel: `data_barang`
+- Kolom: `id`, `nama_barang`, `kategori`, `harga`, `stok`, `gambar`
+<img width="472" height="362" alt="Screenshot 2026-12-20 140658" src="https://github.com/user-attachments/assets/c254a9d7-ce70-4d6a-b743-6661bd2a9e6e" />
+  <img width="347" height="434" alt="Screenshot 2026-12-20 141219" src="https://github.com/user-attachments/assets/194b3172-4bf4-4921-820a-11342f2f5458" />
+<img width="470" height="349" alt="Screenshot 2026-12-20 142702" src="https://github.com/user-attachments/assets/e93871df-ba36-4f6f-bcb6-efba4c37d9f3" />
+<img width="472" height="383" alt="Screenshot 2026-12-20 142730" src="https://github.com/user-attachments/assets/845c172a-d68e-4870-b805-389c413c6461" />
+
+## 3. File yang Digunakan
+- `api/barang.php` – endpoint API untuk mengambil dan menambahkan data barang.
+- `module/barang/api-demo.php` – halaman demo integrasi API.
+- `assets/js/barang-api.js` – JavaScript Fetch API.
+- `index.php` – pengaturan route aplikasi.
+<img width="464" height="469" alt="Screenshot 2026-12-20 142825" src="https://github.com/user-attachments/assets/4b8431ce-8d80-4c31-93f7-e090c83fa476" />
+
+## 4. Metode API
+- **GET:** Mengambil daftar barang dari database.
+- **POST:** Menambahkan barang baru ke database.
+- **Autentikasi:** Pengiriman data POST memerlukan pengguna login.
+- **Validasi:** Memeriksa kelengkapan dan keabsahan data barang.
+
+## 5. Pengujian
+Pengujian dilakukan dengan:
+1. Membuka endpoint API dan memastikan data JSON tampil.
+2. Menampilkan daftar barang menggunakan Fetch GET.
+3. Menambahkan barang menggunakan Fetch POST.
+4. Memastikan barang baru tersimpan di database.
+5. Menguji validasi ketika kolom wajib dikosongkan.
+6. Memastikan pengguna harus login sebelum menambahkan barang.
+
+## 6. Hasil Praktikum
+Integrasi API berhasil dilakukan. Data barang dapat diambil dari database dan ditampilkan secara dinamis menggunakan JavaScript Fetch API. Data barang baru juga berhasil dikirim menggunakan metode POST dan disimpan ke database.
+
+## 7. Kesimpulan
+Praktikum 12 memberikan pemahaman mengenai penggunaan API, metode HTTP GET dan POST, JavaScript Fetch API, validasi data, serta autentikasi pengguna dalam aplikasi web PHP.
